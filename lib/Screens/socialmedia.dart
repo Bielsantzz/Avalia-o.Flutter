@@ -17,7 +17,35 @@ class Socialmedia extends StatelessWidget {
             Link(url_imagem: "https://cdn-icons-png.flaticon.com/512/25/25231.png", nome_rede: "github", link: "https://github.com/Bielsantzz"),
             Link(url_imagem: "https://cdn-icons-png.flaticon.com/512/145/145807.png", nome_rede: "Linkedin", link: "https://www.linkedin.com/in/gabriel-santos-9725a2398"),
         
-        
+        SizedBox(height: 20),
+
+              // CONTAINER DO PROJETO
+              Container(
+                margin: EdgeInsets.symmetric(horizontal: 10),
+                padding: EdgeInsets.all(15),
+                decoration: BoxDecoration(
+                  color: Colors.deepOrange,
+                  borderRadius: BorderRadius.circular(10),
+                ),
+                child: Column(
+                    children: [
+                    Text(
+                      "Projeto: E-commerce",
+                      style: TextStyle(
+                        color: Colors.white,
+                        fontWeight: FontWeight.bold,
+                      ),
+                    ),
+                    SizedBox(height: 10),
+                    Text(
+                      "Aplicativo desenvolvido em Flutter com navegação entre telas e acesso a redes sociais.",
+                      style: TextStyle(color: Colors.white),
+                    ),
+                  ],
+                ),
+              ),
+
+              SizedBox(height: 20),
         
         
         ],

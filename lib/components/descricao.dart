@@ -10,8 +10,8 @@ class Descricao extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Container(
-      width: 300,
-      height: 120,
+      width: MediaQuery.of(context).size.width * 0.5,
+      height: MediaQuery.of(context).size.height * 0.1,
       decoration: BoxDecoration(
         color: Colors.deepOrange,
         borderRadius: BorderRadius.circular(30)

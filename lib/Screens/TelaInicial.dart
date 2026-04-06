@@ -75,8 +75,11 @@ class _TelainicialState extends State<Telainicial> {
               icon: Icon(curtido ? Icons.favorite : Icons.favorite_border,
                 color: curtido ? Colors.red : Colors.white,
                 size: 40,
+                
               ),
             ),
+            
+          
           ],
         ),
       ),
